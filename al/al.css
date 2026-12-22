@@ -1,0 +1,14 @@
+
+body    { font-family: Verdana, Arial, Helvetica, sans-serif; background-color: white; background-image: url("images/al_web_02.jpg"); background-repeat: repeat-x }
+td   { color: #330; font-size: 11px; line-height: 1.25em }
+.all { border: solid 1px #3c5137 }
+.top_rt { border-top: 1px solid #330; border-right: 1px solid #330 }
+.top { border-top: 1px solid #330 }
+.top_rt_lt { border-top: 1px solid #3C5137; border-right: 1px solid #3C5137; border-left: 1px solid #3C5137 }
+.bot_rt_lt  { border-right: 1px solid #3C5137; border-bottom: 1px solid #3C5137; border-left: 1px solid #3C5137 }
+.padding5 { padding: 5px }
+a:link  { color: #A46444 }
+a:visited { color: #A46444 }
+a:hover { color: #363; text-decoration: underline }
+h1     { color: #a46444; font-size: 1.5em; font-weight: bold; margin: 0 0 0 }
+h2     { color: #a46444; font-size: 1.25em; font-weight: bold; margin: 0 0 0 }
